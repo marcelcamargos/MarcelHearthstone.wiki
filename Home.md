@@ -15,7 +15,7 @@ Chamada do endpoint concluída:
 
 Estrutura geral do projeto:
 
-![](https://github.com/marcelcamargos/MarcelHearthstone/blob/master/estrutura%20geral%20do%20projeto.png)
+
 
 Testes unitários executados:
 
