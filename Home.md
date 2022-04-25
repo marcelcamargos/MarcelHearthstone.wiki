@@ -7,11 +7,11 @@ Após escolher um card da tela inicial:
 
 Progresso da chamada do endpoint:
 
-![](https://github.com/marcelcamargos/MarcelHearthstone/blob/master/Simulator%20Screen%20Shot%20-%20iPhone%2012%20-%202022-04-23%20at%2019.12.28.png)
+![](https://github.com/marcelcamargos/MarcelHearthstone/blob/master/Imagens/Simulator%20Screen%20Shot%20-%20iPhone%2012%20-%202022-04-23%20at%2019.12.28.png)
 
 Chamada do endpoint concluída:
 
-![](https://github.com/marcelcamargos/MarcelHearthstone/blob/master/Simulator%20Screen%20Shot%20-%20iPhone%2012%20-%202022-04-23%20at%2019.12.36.png)
+![](https://github.com/marcelcamargos/MarcelHearthstone/blob/master/Imagens/testes%20unitarios%20executados.png)
 
 Estrutura geral do projeto:
 
@@ -19,4 +19,4 @@ Estrutura geral do projeto:
 
 Testes unitários executados:
 
-![](https://github.com/marcelcamargos/MarcelHearthstone/blob/master/testes%20unitarios%20executados.png)
+![](https://github.com/marcelcamargos/MarcelHearthstone/blob/master/Imagens/testes%20unitarios%20executados.png)
